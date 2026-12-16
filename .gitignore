@@ -54,6 +54,9 @@ AGENTS.md
 SourceArt/**/*.png
 SourceArt/**/*.tga
 
+# Local FBX preparation helper
+/SourceArt/Enemy/split_head_material.py
+
 # Binary Files
 Binaries/*
 Plugins/**/Binaries/*
